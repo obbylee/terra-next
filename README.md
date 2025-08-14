@@ -2,6 +2,16 @@
 
 A robust and scalable API built with **Next.js API Routes**, Zod, and Prisma, designed to manage information about various spaces, their features, and user interactions. This API serves as the backbone for a platform focused on discovering and exploring places.
 
+## 📚 A Learning Project
+
+This project was built as a hands-on learning exercise to master the modern API development features of Next.js. It focuses on implementing a secure, scalable, and maintainable backend using:
+
+- **Next.js Route Handlers** for building a full RESTful API.
+- **Middleware** for a stateless authentication and authorization flow.
+- **JWTs with `jose`** for secure token-based authentication.
+- **Zod** for robust and type-safe request validation.
+- **Prisma** for powerful and efficient database interactions.
+
 ## ✨ Features
 
 - **RESTful API Endpoints**: Comprehensive routes for managing users, authentication, and various "spaces" (e.g., parks, historical sites, attractions), powered by Next.js API Routes for seamless integration within a Next.js application.
@@ -9,13 +19,12 @@ A robust and scalable API built with **Next.js API Routes**, Zod, and Prisma, de
 - **Authentication & Authorization**: Secure user authentication workflows.
 - **JSON Schema Validation**: Robust input validation using Zod schemas.
 - **Fast Development Environment**: Powered by Bun for quick installations and rapid iteration.
-- **Built-in OpenAPI Documentation (Planned Integration)**: While the previous Hono setup offered direct OpenAPI integration, Next.js API Routes typically require a dedicated library (e.g., `next-swagger-doc`) or a custom solution for generating interactive API documentation. This will be integrated as a future enhancement.
 
 ## 🛠️ Technologies Used
 
-- **Framework**: [Next.js](https://nextjs.org/) (specifically [API Routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) or [Route Handlers](https://nextjs.org/docs/app/building-your-application/routing/route-handlers) if using the App Router)
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
 - **ORM**: [Prisma](https://www.prisma.io/)
-- **Database**: PostgreSQL (or your chosen relational DB)
+- **Database**: PostgreSQL
 - **Schema Validation**: [Zod](https://zod.dev/)
 - **Runtime/Package Manager**: [Bun](https://bun.sh/)
 - **Containerization**: [Docker](https://www.docker.com/) / [Docker Compose](https://docs.docker.com/compose/)
@@ -37,7 +46,7 @@ Before you begin, ensure you have the following installed:
 1.  **Clone the Repository:**
 
     ```bash
-    git clone [https://github.com/obbylee/terra-next.git](https://github.com/obbylee/terra-next.git)
+    git clone https://github.com/obbylee/terra-next.git
     cd terra-next
     ```
 
@@ -120,4 +129,4 @@ Example paths based on common Next.js API routing conventions:
 - `/api/categories` - Management of space categories
 - `/api/types` - Management of space types
 
-For detailed request/response schemas and examples, you would typically refer to the code itself, or integrate a separate API documentation tool (see "Built-in OpenAPI Documentation" in Features).
+For detailed request/response schemas and examples, you would typically refer to the code itself.
